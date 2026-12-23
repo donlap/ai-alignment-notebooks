@@ -1,6 +1,6 @@
 # AI Alignment Notebooks
 
-Notebooks to accompany the course materials in [CIS 7000: Mathematical Foundations of AI Alignment](https://aaroth.github.io/cis-7000-ai-alignment/) by Aaron Roth.
+Notebooks to accompany the course materials in [CIS 7000: Mathematical Foundations of AI Alignment](https://aaroth.github.io/cis-7000-ai-alignment/) by [Aaron Roth](https://www.cis.upenn.edu/~aaroth/).
 
 There is one notebook per chapter. The models are small versions of Qwen2.5 and SmolLM2, so a free Colab GPU should be enough.
 
